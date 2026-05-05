@@ -397,3 +397,16 @@ html, body {
         padding: 10px 0 !important;
     }
 }
+/* FIXED NAVBAR ONLY */
+.navbar {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+/* Prevent content from hiding behind fixed navbar */
+body {
+    padding-top: 90px;
+}
